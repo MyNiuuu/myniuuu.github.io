@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07T09:54:43.522439+00:00",
+  "updated_at": "2026-12-08T06:09:10.369671+00:00",
   "repository_count": 24,
-  "total_stars": 3427,
+  "total_stars": 3429,
   "repositories": {
     "ailab-cvc/cv-vae": {
       "id": 807517499,
@@ -86,7 +86,7 @@
     "tencentarc/stereocrafter": {
       "id": 908958874,
       "name": "TencentARC/StereoCrafter",
-      "stars": 540
+      "stars": 541
     },
     "visionary-laboratory/spacedg": {
       "id": 1232593062,
@@ -96,7 +96,7 @@
     "visionary-laboratory/visionary": {
       "id": 1111539438,
       "name": "Visionary-Laboratory/visionary",
-      "stars": 535
+      "stars": 536
     },
     "yifever20002/composia": {
       "id": 1180420013,
