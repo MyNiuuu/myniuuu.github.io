@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T15:26:40.076594+00:00",
+  "updated_at": "2026-12-11T16:30:07.486197+00:00",
   "repository_count": 24,
-  "total_stars": 3438,
+  "total_stars": 3441,
   "repositories": {
     "ailab-cvc/cv-vae": {
       "id": 807517499,
@@ -21,7 +21,7 @@
     "alayalab/meshaxiom": {
       "id": 1420530892,
       "name": "AlayaLab/MeshAxiom",
-      "stars": 98
+      "stars": 99
     },
     "alayalab/pwm": {
       "id": 1358009970,
@@ -86,7 +86,7 @@
     "tencentarc/stereocrafter": {
       "id": 908958874,
       "name": "TencentARC/StereoCrafter",
-      "stars": 541
+      "stars": 542
     },
     "visionary-laboratory/spacedg": {
       "id": 1232593062,
@@ -96,7 +96,7 @@
     "visionary-laboratory/visionary": {
       "id": 1111539438,
       "name": "Visionary-Laboratory/visionary",
-      "stars": 537
+      "stars": 538
     },
     "yifever20002/composia": {
       "id": 1180420013,
