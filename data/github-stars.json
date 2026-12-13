@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12T15:39:32.039225+00:00",
+  "updated_at": "2026-12-13T14:31:02.151206+00:00",
   "repository_count": 24,
-  "total_stars": 3445,
+  "total_stars": 3473,
   "repositories": {
     "ailab-cvc/cv-vae": {
       "id": 807517499,
@@ -21,7 +21,7 @@
     "alayalab/meshaxiom": {
       "id": 1420530892,
       "name": "AlayaLab/MeshAxiom",
-      "stars": 102
+      "stars": 129
     },
     "alayalab/pwm": {
       "id": 1358009970,
@@ -96,7 +96,7 @@
     "visionary-laboratory/visionary": {
       "id": 1111539438,
       "name": "Visionary-Laboratory/visionary",
-      "stars": 538
+      "stars": 539
     },
     "yifever20002/composia": {
       "id": 1180420013,
