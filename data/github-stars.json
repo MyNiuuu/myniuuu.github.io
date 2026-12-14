@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-13T14:31:02.151206+00:00",
+  "updated_at": "2026-12-14T15:47:26.935715+00:00",
   "repository_count": 24,
-  "total_stars": 3473,
+  "total_stars": 3475,
   "repositories": {
     "ailab-cvc/cv-vae": {
       "id": 807517499,
@@ -21,7 +21,7 @@
     "alayalab/meshaxiom": {
       "id": 1420530892,
       "name": "AlayaLab/MeshAxiom",
-      "stars": 129
+      "stars": 131
     },
     "alayalab/pwm": {
       "id": 1358009970,
