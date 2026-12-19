@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T06:43:23.713847+00:00",
+  "updated_at": "2026-12-19T06:25:29.691238+00:00",
   "repository_count": 24,
-  "total_stars": 3483,
+  "total_stars": 3487,
   "repositories": {
     "ailab-cvc/cv-vae": {
       "id": 807517499,
@@ -21,7 +21,7 @@
     "alayalab/meshaxiom": {
       "id": 1420530892,
       "name": "AlayaLab/MeshAxiom",
-      "stars": 142
+      "stars": 145
     },
     "alayalab/pwm": {
       "id": 1358009970,
@@ -36,7 +36,7 @@
     "alayalab/worldsculpt": {
       "id": 1354411229,
       "name": "AlayaLab/WorldSculpt",
-      "stars": 371
+      "stars": 372
     },
     "joseph-lin-tech/event_attack_physics": {
       "id": 1121568913,
